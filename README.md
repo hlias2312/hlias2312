@@ -16,14 +16,14 @@ Harvard CS50 certified · Building full-stack apps with Python, Django and React
 ### 🎯 Job Application Tracker
 Full-stack Django app to track job applications with dashboard and statistics.
 > Django · Bootstrap · SQLite · Railway
-- **Live:** [[link](https://job-tracker-production-f6c4.up.railway.app)]
+- **Live:** [[Job Application Tracker](https://job-tracker-production-f6c4.up.railway.app)]
 - **Repo:** [github.com/hlias2312/job-tracker](https://github.com/hlias2312/job-tracker)
 
 ### 💰 Expense Tracker (Full Stack)
 REST API with Django REST Framework + React frontend. Features token authentication, filtering, and summary dashboard.
 > Django REST Framework · React · Vite · Railway · Vercel
-- **Live App:** [[link](https://expense-tracker-frontend-nine-eta.vercel.app)]
-- **API:** [[link](https://expense-tracker-api-production-7af4.up.railway.app/api/)]
+- **Live App:** [[Expense Tracker](https://expense-tracker-frontend-nine-eta.vercel.app)]
+- **API:** [[API](https://expense-tracker-api-production-7af4.up.railway.app/api/)]
 - **Repos:** [API](https://github.com/hlias2312/expense-tracker-api) | [Frontend](https://github.com/hlias2312/expense-tracker-frontend)
 
 ## 📚 Currently Learning
@@ -32,3 +32,4 @@ REST API with Django REST Framework + React frontend. Features token authenticat
 
 ## 📫 Get in touch
 - 📧 hsirmanoglou@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/ilias-syrmanoglou-4babaa413/)
